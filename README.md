@@ -10,7 +10,7 @@ About Me
 const kira = {  
   name: "Kira",  
   bio: "Building random stuff.",  
-  role: "No Roles 🥀",  
+  role: "Hacker, Developer",  
 };
 
 
