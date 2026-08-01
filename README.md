@@ -1,5 +1,4 @@
-Update
-A hacker theme.
+
 
 <div align="center">  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,100:2563eb&text=Kira&fontColor=ffffff&fontSize=55&animation=fadeIn" width="100%">  <img src="./file/img.jpg" width="260" alt="Kira">  <br><br>
 
